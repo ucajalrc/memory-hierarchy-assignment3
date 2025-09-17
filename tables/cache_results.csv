@@ -1,0 +1,5 @@
+Config,simSeconds,numCycles,IPC,L1D Misses,L1I Misses,L2 Misses
+Baseline,6e-06,11887,0.4807,—,—,—
+L1 Cache,6e-06,11887,0.4807,135,230,64
+L2 Cache,6e-06,11887,0.4807,135,230,364
+High Assoc,6e-06,11887,0.4807,135,230,364
